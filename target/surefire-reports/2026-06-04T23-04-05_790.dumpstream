@@ -1,0 +1,5 @@
+# Created at 2026-06-04T23:04:06.188
+Boot Manifest-JAR contains absolute paths in classpath 'D:\smart_queue_management_system\SmartQueueManagement\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
